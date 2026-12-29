@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.5.2",
-  "apk": "PackMix-0.5.2-SpesaSerena-beta.apk",
-  "sha256": "e12ff0e2712c6010b7678e3e87f7657d384a0e81af563d0cf07c17501af42e5b",
-  "size": 4907549,
-  "notes": "Serena Copilot: guida, domande sulla spesa, suggerimenti locali su prezzi e informazioni nutrizionali comparabili. Il negozio unico resta bloccato nelle alternative e durante la ricerca. IA online facoltativa predisposta, da attivare con il servizio Cloudflare; nessun modello pesante incluso. Android 8+."
+  "versionCode": 17,
+  "versionName": "0.5.3",
+  "apk": "PackMix-0.5.3-SpesaSerena-beta.apk",
+  "sha256": "481d7f9608b4191fdba9fe567d97252ac7e65afa0e97bfcea54fbd7665f58790",
+  "size": 4915741,
+  "notes": "Serena cerca direttamente i prodotti richiesti, anche senza una lista. Condividi la spesa completata come PDF A4 o messaggio WhatsApp: prodotti, prezzi, quantità, negozi, indirizzi verificati e articoli mancanti. Il negozio unico resta vincolato. Android 8+."
 }
