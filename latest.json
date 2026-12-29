@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.5.3",
-  "apk": "PackMix-0.5.3-SpesaSerena-beta.apk",
-  "sha256": "481d7f9608b4191fdba9fe567d97252ac7e65afa0e97bfcea54fbd7665f58790",
-  "size": 4915741,
-  "notes": "Serena cerca direttamente i prodotti richiesti, anche senza una lista. Condividi la spesa completata come PDF A4 o messaggio WhatsApp: prodotti, prezzi, quantità, negozi, indirizzi verificati e articoli mancanti. Il negozio unico resta vincolato. Android 8+."
+  "versionCode": 18,
+  "versionName": "0.5.4",
+  "apk": "PackMix-0.5.4-SpesaSerena-beta.apk",
+  "sha256": "f7a8e05bb32b8fbc1b86ef50334bd719edb3cdde1a392fe1bbb09de4cba315b6",
+  "size": 4928029,
+  "notes": "Lista permanente con spunte e prezzi modificabili, totale aggiornato in negozio, WhatsApp più compatto, ricerca bilanciata tra cataloghi online e confronto per negozio. Verifica del prezzo dalla fonte, dati e vincolo di negozio preservati. Android 8+."
 }
