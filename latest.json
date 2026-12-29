@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.9",
-  "apk": "PackMix-0.4.9-SpesaSerena-beta.apk",
-  "sha256": "72176d618fd9b5c1161ffff0af5cfb07dca23be629a5bc9bfb7b3a3ce8c4dc1b",
-  "size": 4702540,
-  "notes": "Smart Voice AI: dettatura italiana naturale, correzioni, quantità e confezioni, trascrizioni alternative e conferma della lista. Gemini Nano facoltativo sui dispositivi compatibili; parser locale sempre disponibile. Android 8 o superiore."
+  "versionCode": 13,
+  "versionName": "0.4.10",
+  "apk": "PackMix-0.4.10-SpesaSerena-beta.apk",
+  "sha256": "79db20303a33cf38ddf5d4eb6f82253c22b96cc07bbb53384e6b6cc45d5b4ba3",
+  "size": 4710732,
+  "notes": "Smart Voice: ascolto cumulativo con pause, ripresa e bozza locale; quantità manuali; suggerimenti per nomi incerti; marca, negozio e indirizzo verificato in evidenza; offerte alternative confrontate per quantità richiesta. Nuovo permesso microfono su richiesta. Android 8 o superiore."
 }
