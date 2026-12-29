@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.5.1",
-  "apk": "PackMix-0.5.1-SpesaSerena-beta.apk",
-  "sha256": "c3cfa4617750f59633fff02eba7cc81039f0fbe25c60f651abbf2f2852f36514",
-  "size": 4899357,
-  "notes": "Lista semplice: risultati compatti come uno scontrino, foto, quantità e prezzo, spunta e cambio prodotto toccando la riga. Identità alimentare distinta dagli ingredienti: castagne non sono miele, legno, utensili o pasta. Scelta esplicita dei significati alternativi. Indicazioni per filiale quando identificata; prezzi online distinti. Android 8 o superiore."
+  "versionCode": 16,
+  "versionName": "0.5.2",
+  "apk": "PackMix-0.5.2-SpesaSerena-beta.apk",
+  "sha256": "e12ff0e2712c6010b7678e3e87f7657d384a0e81af563d0cf07c17501af42e5b",
+  "size": 4907549,
+  "notes": "Serena Copilot: guida, domande sulla spesa, suggerimenti locali su prezzi e informazioni nutrizionali comparabili. Il negozio unico resta bloccato nelle alternative e durante la ricerca. IA online facoltativa predisposta, da attivare con il servizio Cloudflare; nessun modello pesante incluso. Android 8+."
 }
