@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.4.10",
-  "apk": "PackMix-0.4.10-SpesaSerena-beta.apk",
-  "sha256": "79db20303a33cf38ddf5d4eb6f82253c22b96cc07bbb53384e6b6cc45d5b4ba3",
-  "size": 4710732,
-  "notes": "Smart Voice: ascolto cumulativo con pause, ripresa e bozza locale; quantità manuali; suggerimenti per nomi incerti; marca, negozio e indirizzo verificato in evidenza; offerte alternative confrontate per quantità richiesta. Nuovo permesso microfono su richiesta. Android 8 o superiore."
+  "versionCode": 14,
+  "versionName": "0.5.0",
+  "apk": "PackMix-0.5.0-SpesaSerena-beta.apk",
+  "sha256": "e6cc5ca9087f44f62aebe6e6c1feeee9a21ac5bd02a4dca1cdc4396d0b08520d",
+  "size": 4895261,
+  "notes": "Serena AI locale: 417 categorie e circa 9.500 esempi; comprensione di errori e frasi, suggerimenti prudenti, quantità manuali nella dettatura. Lista a reparti con spunta, nuova pagina risultati, prezzi/negozi chiari, offerte alternative e correzione indirizzi. Android 8 o superiore."
 }
