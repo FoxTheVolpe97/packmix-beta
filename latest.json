@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.5.0",
-  "apk": "PackMix-0.5.0-SpesaSerena-beta.apk",
-  "sha256": "e6cc5ca9087f44f62aebe6e6c1feeee9a21ac5bd02a4dca1cdc4396d0b08520d",
-  "size": 4895261,
-  "notes": "Serena AI locale: 417 categorie e circa 9.500 esempi; comprensione di errori e frasi, suggerimenti prudenti, quantità manuali nella dettatura. Lista a reparti con spunta, nuova pagina risultati, prezzi/negozi chiari, offerte alternative e correzione indirizzi. Android 8 o superiore."
+  "versionCode": 15,
+  "versionName": "0.5.1",
+  "apk": "PackMix-0.5.1-SpesaSerena-beta.apk",
+  "sha256": "c3cfa4617750f59633fff02eba7cc81039f0fbe25c60f651abbf2f2852f36514",
+  "size": 4899357,
+  "notes": "Lista semplice: risultati compatti come uno scontrino, foto, quantità e prezzo, spunta e cambio prodotto toccando la riga. Identità alimentare distinta dagli ingredienti: castagne non sono miele, legno, utensili o pasta. Scelta esplicita dei significati alternativi. Indicazioni per filiale quando identificata; prezzi online distinti. Android 8 o superiore."
 }

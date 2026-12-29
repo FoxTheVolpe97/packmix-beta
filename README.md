@@ -1,16 +1,15 @@
 # Spesa Serena — beta Android
 
-Versione 0.5.0 Serena AI (29 dicembre 2026).
+Versione 0.5.1 Lista semplice (29 dicembre 2026).
 
-[Scarica l'APK beta 0.5.0](https://github.com/FoxTheVolpe97/packmix-beta/raw/refs/heads/main/PackMix-0.5.0-SpesaSerena-beta.apk)
+[Scarica l'APK beta 0.5.1](https://github.com/FoxTheVolpe97/packmix-beta/raw/refs/heads/main/PackMix-0.5.1-SpesaSerena-beta.apk)
 
-- Serena Intent: modello locale originale a codice aperto (MIT), 417 categorie, 9.526 esempi di addestramento anche sintetici. Nessun token/API a pagamento, nessun download del modello. Non è un chatbot generativo.
-- Lista semplice per reparto, spunta prodotti, quantità guidate, ripetizione e condivisione locali.
-- Dettatura cumulativa con pause, correzioni e quantità da scegliere a mano; riconoscimento vocale Android può utilizzare la rete.
-- Risultati separati dalla lista: confronto prezzi online, un solo rivenditore online e, quando sono disponibili rilevazioni recenti, singola filiale fisica. Marca, foto verificabili, formato, prezzo e indirizzo quando disponibile; correzione coordinate invertite della fonte regionale.
-- Le offerte alternative non sono incluse nel totale automaticamente. I prezzi online, gli indirizzi censiti e le osservazioni non garantiscono scorte, prezzo in filiale o consegna.
-- Android 8+, stessa firma beta e package. In caso di aggiornamento sopra la vecchia versione, dati locali conservati salvo errori del dispositivo. Torna indietro senza cancellare la lista.
+- Risultati compatti: foto, quantità, prezzo, spunta; un solo pulsante per il negozio. Tocca una riga per vedere alternative, significati diversi e dettagli.
+- Verifica dell'identità del prodotto: castagne non sono miele di castagno, legno, utensili, pasta o prodotti derivati. Se manca un prodotto compatibile, non viene sostituito automaticamente.
+- Serena Intent locale originale MIT, senza token a pagamento. 417 categorie e circa 9.500 esempi (anche sintetici), dettatura cumulativa e quantità manuali.
+- Confronto online; quando esistono indirizzi identificati, indicazioni verso la filiale. Prezzo online e disponibilità in filiale non garantiti. Se manca un indirizzo fisico verificato, viene indicato il rivenditore online.
+- Stessa firma beta e package, Android 8 o superiore. Liste locali conservate aggiornando sopra la vecchia versione salvo problemi del dispositivo.
 
 Beta per collaudo: non disabilitare le protezioni Android. Prima della commercializzazione, verificare autorizzazioni e licenze dei cataloghi e completare i test su dispositivi fisici.
 
-SHA-256 APK: `e6cc5ca9087f44f62aebe6e6c1feeee9a21ac5bd02a4dca1cdc4396d0b08520d`
+SHA-256 APK: `c3cfa4617750f59633fff02eba7cc81039f0fbe25c60f651abbf2f2852f36514`
