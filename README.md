@@ -1,11 +1,13 @@
-# PackMix — Canale beta Android
+# Spesa Serena — beta Android
 
-## Ultima versione: 0.4.6 Smart Voice
+Precedentemente PackMix. Versione 0.4.7 Smart Quantità (29 dicembre 2026).
 
-[Scarica PackMix 0.4.6 Smart Voice (APK)](https://github.com/FoxTheVolpe97/packmix-beta/raw/refs/heads/main/PackMix-0.4.6-Smart-Voice-beta.apk)
+[Scarica l'APK beta 0.4.7](https://github.com/FoxTheVolpe97/packmix-beta/raw/refs/heads/main/PackMix-0.4.7-SpesaSerena-beta.apk)
 
-Assistente linguistico locale specializzato, correzioni trasparenti, suggerimenti al carattere, cataloghi online e sinonimi, dettatura italiana con conferma delle quantità, liste fino a 16 articoli. La voce è elaborata dal riconoscitore del telefono (può usare Internet); PackMix non salva l'audio. Non è un modello generativo nel runtime.
+- La lista della spesa si apre direttamente.
+- Unità intelligenti: confezioni, peso, volume o pezzi in base al prodotto.
+- Confezioni reali e indicazione esplicita della quantità in eccesso.
+- Nuova identità Spesa Serena, dettatura e suggerimenti mantenuti.
+- APK firmato con lo stesso certificato beta, stesso package Android e dati locali conservabili aggiornando sopra la versione precedente.
 
-Canale pubblico per il collaudo, non una versione commerciale. L’APK ha la stessa firma delle beta precedenti. Il file `latest.json` viene pubblicato insieme all’APK; PackMix controlla la versione con consenso e, dalla 0.4.6, apre il download diretto nel browser. Android gestisce l’installazione. Non disinstallare la beta precedente se desideri conservare i tuoi dati. Nessuna chiave di firma o foto utente viene pubblicata.
-
-I prezzi di filiale sono stime da rilevazioni recenti; non garantiscono disponibilità o prezzo corrente. Prima di commercializzare, verificare autorizzazioni e condizioni dei fornitori dati e completare l’informativa privacy. La variante Google Play sarà separata.
+Il nome del file APK conserva il prefisso PackMix per compatibilità con il controllo aggiornamenti delle versioni precedenti. Prezzi e assortimento non garantiscono disponibilità o prezzo del punto vendita. Beta per collaudo; non disabilitare i controlli di sicurezza Android.

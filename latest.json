@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.6",
-  "apk": "PackMix-0.4.6-Smart-Voice-beta.apk",
-  "sha256": "5bd5f0e63de334412ba63bdb361009daa6237890310befa1ccc31de025afaca2",
-  "size": 411107,
-  "notes": "Smart Voice: corregge refusi e sinonimi, suggerisce mentre scrivi, detta e rivede una lista intera, avvisa dei prodotti non trovati, fino a 16 articoli per ricerca. Aggiornamento con link APK diretto dal browser Android. Beta da collaudare."
+  "versionCode": 10,
+  "versionName": "0.4.7",
+  "apk": "PackMix-0.4.7-SpesaSerena-beta.apk",
+  "sha256": "cb428175efb9eaa96a3536004f622be2f973e922efd920098ed2e9fcd923c6e3",
+  "size": 444012,
+  "notes": "Spesa Serena (ex PackMix): lista della spesa all'apertura, nuova grafica, quantità intelligenti e confezioni intere, unità compatibili, eccedenze e formati reali, sinonimi per prodotti difficili. Mantiene i dati della beta precedente."
 }
