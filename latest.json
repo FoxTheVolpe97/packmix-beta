@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.7",
-  "apk": "PackMix-0.4.7-SpesaSerena-beta.apk",
-  "sha256": "cb428175efb9eaa96a3536004f622be2f973e922efd920098ed2e9fcd923c6e3",
+  "versionCode": 11,
+  "versionName": "0.4.8",
+  "apk": "PackMix-0.4.8-SpesaSerena-beta.apk",
+  "sha256": "ac47ec099641770341cdf46a98277f00ed2303f81ee3f67abf438af9fa1e8deb",
   "size": 444012,
-  "notes": "Spesa Serena (ex PackMix): lista della spesa all'apertura, nuova grafica, quantità intelligenti e confezioni intere, unità compatibili, eccedenze e formati reali, sinonimi per prodotti difficili. Mantiene i dati della beta precedente."
+  "notes": "Spesa Serena (ex PackMix): lista della spesa all'apertura, nuova grafica, quantità intelligenti, confezioni reali, unità compatibili, eccedenze, sinonimi per prodotti difficili. Migliorata la leggibilità delle unità sui display piccoli. Mantiene i dati locali della beta precedente."
 }
