@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.5",
-  "apk": "PackMix-0.4.5-Smart-beta.apk",
-  "sha256": "97b48bb66e10e535cf3b949d4ffa17e99d3348c9800c00ce3c7d14143944e9f2",
-  "size": 394723,
-  "notes": "PackMix 0.4.5 Smart: tutorial interattivo, raggio 5–30 km, foto di catalogo con controllo d’identità, suggerimenti smart e confronto tra filiali singole con rilevazioni recenti. Beta di prova: i prezzi e le scorte non sono garantiti."
+  "versionCode": 9,
+  "versionName": "0.4.6",
+  "apk": "PackMix-0.4.6-Smart-Voice-beta.apk",
+  "sha256": "5bd5f0e63de334412ba63bdb361009daa6237890310befa1ccc31de025afaca2",
+  "size": 411107,
+  "notes": "Smart Voice: corregge refusi e sinonimi, suggerisce mentre scrivi, detta e rivede una lista intera, avvisa dei prodotti non trovati, fino a 16 articoli per ricerca. Aggiornamento con link APK diretto dal browser Android. Beta da collaudare."
 }
