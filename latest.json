@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.4.8",
-  "apk": "PackMix-0.4.8-SpesaSerena-beta.apk",
-  "sha256": "ac47ec099641770341cdf46a98277f00ed2303f81ee3f67abf438af9fa1e8deb",
-  "size": 444012,
-  "notes": "Spesa Serena (ex PackMix): lista della spesa all'apertura, nuova grafica, quantità intelligenti, confezioni reali, unità compatibili, eccedenze, sinonimi per prodotti difficili. Migliorata la leggibilità delle unità sui display piccoli. Mantiene i dati locali della beta precedente."
+  "versionCode": 12,
+  "versionName": "0.4.9",
+  "apk": "PackMix-0.4.9-SpesaSerena-beta.apk",
+  "sha256": "72176d618fd9b5c1161ffff0af5cfb07dca23be629a5bc9bfb7b3a3ce8c4dc1b",
+  "size": 4702540,
+  "notes": "Smart Voice AI: dettatura italiana naturale, correzioni, quantità e confezioni, trascrizioni alternative e conferma della lista. Gemini Nano facoltativo sui dispositivi compatibili; parser locale sempre disponibile. Android 8 o superiore."
 }
